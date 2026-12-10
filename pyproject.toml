@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanoid-cosoccer"
+version = "0.1.0"
+description = "Isaac Lab extension combining HumanoidSoccer kicker and Humanoid-Goalkeeper"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "CC-BY-NC-SA-4.0" }
+dependencies = [
+    "psutil",
+    "toml",
+]
+
+[tool.setuptools.packages.find]
+where = ["source/cosoccer"]

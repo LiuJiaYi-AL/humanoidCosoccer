@@ -1,0 +1,23 @@
+#usda 1.0
+(
+    defaultPrim = "Field"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Field"
+{
+    double3 xformOp:translate = (-9, 18.5, 0.6000000238418579)
+    uniform token[] xformOpOrder = ["xformOp:translate"]
+
+    def Xform "FieldMesh" (
+        prepend references = @/home/liujiayi/humanoidCoSoccer/assets/soccer_field.usdz@
+    )
+    {
+        float xformOp:rotateX = 90
+        float3 xformOp:scale = (0.0038642592, 0.0038642592, 0.0038642592)
+        double3 xformOp:translate = (966.4000244140625, -147, -2135.60009765625)
+        uniform token[] xformOpOrder = ["xformOp:rotateX", "xformOp:scale", "xformOp:translate"]
+    }
+}
+

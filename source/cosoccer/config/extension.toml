@@ -1,0 +1,23 @@
+[package]
+
+version = "0.1.0"
+category = "isaaclab"
+readme  = "README.md"
+title = "Humanoid Co-Soccer"
+author = "Humanoid Co-Soccer Project Developers"
+maintainer = "Humanoid Co-Soccer Project Developers"
+description = "Isaac Lab extension combining HumanoidSoccer kicker and Humanoid-Goalkeeper into one kick-vs-goalkeeper scene"
+repository = ""
+keywords = ["extension", "cosoccer", "isaaclab", "humanoid", "soccer", "goalkeeper"]
+
+[dependencies]
+"isaaclab" = {}
+"isaaclab_assets" = {}
+"isaaclab_mimic" = {}
+"isaaclab_rl" = {}
+"isaaclab_tasks" = {}
+
+[[python.module]]
+name = "cosoccer"
+
+[isaac_lab_settings]

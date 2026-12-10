@@ -1,0 +1,38 @@
+#usda 1.0
+(
+    defaultPrim = "SoccerBall"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "SoccerBall" (
+    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+)
+{
+    bool physics:disableGravity = 0
+    bool physics:kinematicEnabled = 0
+    float physics:mass = 0.4
+    bool physics:rigidBodyEnabled = 1
+
+    def Sphere "BallCollider" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMaterialAPI"]
+    )
+    {
+        bool physics:collisionEnabled = 1
+        float physics:dynamicFriction = 0.1
+        float physics:restitution = 1
+        float physics:staticFriction = 0.1
+        uniform token purpose = "guide"
+        double radius = 0.11
+    }
+
+    def Xform "VisualMesh" (
+        prepend references = @/home/liujiayi/humanoidCoSoccer/assets/soccer_ball.usdz@
+    )
+    {
+        float3 xformOp:scale = (0.00073333335, 0.00073333335, 0.00073333335)
+        double3 xformOp:translate = (-0, -150, -0)
+        uniform token[] xformOpOrder = ["xformOp:scale", "xformOp:translate"]
+    }
+}
+

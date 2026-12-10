@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pytest_cache/
+
+# Isaac Sim / Isaac Lab build artifacts
+.isaaclab/
+_isaac_sim*
+_repo
+_build
+.lastformat
+
+# Training outputs / checkpoints (the two reference ckpts in this repo are
+# force-added explicitly; everything else under logs/ is ignored)
+logs/**
+!logs/.gitkeep
+runs/
+outputs/
+videos/
+wandb/
+.neptune/
+*.pt
+*.onnx
+*.pth
+
+# Notebooks / temp
+*.tmp
+*.csv
+*.pkl
+*.zarr
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Personal inspection scripts with hardcoded paths
+_fk.py
