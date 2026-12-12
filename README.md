@@ -8,6 +8,7 @@ This repository combines the kicker from HumanoidSoccer and the goalkeeper from 
 
 [![teaser](media/teaser.png "teaser")]()
 
+
 ## Repository Layout
 This project contains three repositories:
 ```text
@@ -16,6 +17,7 @@ humanoid-cosoccer/
 ├── Humanoid-Goalkeeper/      # goalkeeper training (fork of Sage-PhysicalAI/Humanoid-Goalkeeper)
 └── humanoidCosoccer/         # this repo: kicker-vs-goalkeeper integration and self-play
 ```
+
 
 ## Installation
 **Clone the three repositories**
@@ -53,6 +55,7 @@ export SOCCER_BALL_USD="$PWD/assets/soccer_ball_viz.usda"
 export SOCCER_FIELD_USD="$PWD/assets/soccer_field_viz.usda"
 ```
 
+
 ## Play
 ```
 conda activate lab_gk
@@ -67,25 +70,27 @@ python scripts/play_kick_vs_gk.py \
   --num_envs 1
 ```
 
-
-
 > **Note**: Training the standalone kicker / keeper is done in their respective repos, not here. See:
 > - `HumanoidSoccer/scripts/rsl_rl/train_multi.py` (kicker)
 > - `Humanoid-Goalkeeper/scripts/train_himppo.py` (keeper)
 
 
-
-## Note on versions
-
-This fork does **not** match the upstream installation instructions:
-
+## Acknowledgements
+This project builds on two open-source codebases:
+- **Kicker**: [TeleHuman/HumanoidSoccer](https://github.com/TeleHuman/HumanoidSoccer) —
+  "Learning Soccer Skills for Humanoid Robots: A Progressive Perception-Action Framework"
+  (Kong et al., 2026), licensed under CC BY-NC 4.0.
+- **Goalkeeper**: [Sage-PhysicalAI/Humanoid-Goalkeeper](https://github.com/Sage-PhysicalAI/Humanoid-Goalkeeper) —
+  "Humanoid Goalkeeper: Learning from Position Conditioned Task-Motion Constraints"
+  (Ren et al., 2025), licensed under CC BY-NC-SA 4.0.
+Modifications made in this fork:
+- Both codebases have been ported to Isaac Sim 6.0 / Isaac Lab 3.0.0
+  (originally v2.1.1 and IsaacGym, respectively).
 | Repo | Upstream README says | This fork uses |
 |---|---|---|
 | `HumanoidSoccer` | Isaac Lab v2.1.1 | **Isaac Lab 3.0.0** (Isaac Sim 6.0) |
 | `Humanoid-Goalkeeper` | IsaacGym + legged_gym, Python 3.8 | **Isaac Lab 3.0.0**, Python 3.12 |
 
-
-All three repos share the single `lab_gk` conda environment.
 
 ## License
 
