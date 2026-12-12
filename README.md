@@ -3,13 +3,13 @@
 <div align="center">
   
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
-[![YouTube 🎬](https://img.shields.io/badge/Youtube-🎬-red)]()
+[![YouTube 🎬](https://img.shields.io/badge/Youtube-🎬-red)](https://www.youtube.com/@HumanoidCosoccer)
 
 </div>
   
 This repository combines the kicker from HumanoidSoccer and the goalkeeper from Humanoid-Goalkeeper into one Isaac Lab scene. It loads both checkpoints and runs a kick-vs-goalkeeper demo
 
-[![teaser](media/teaser.png "teaser")]()
+![p](0.jpg)
 
 
 ## Repository Layout
@@ -89,6 +89,7 @@ This project builds on two open-source codebases:
 Modifications made in this fork:
 - Both codebases have been ported to Isaac Sim 6.0 / Isaac Lab 3.0.0
   (originally v2.1.1 and IsaacGym, respectively).
+  
 | Repo | Upstream README says | This fork uses |
 |---|---|---|
 | `HumanoidSoccer` | Isaac Lab v2.1.1 | **Isaac Lab 3.0.0** (Isaac Sim 6.0) |
