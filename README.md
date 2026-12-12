@@ -1,9 +1,12 @@
 <p align="center">
 <h1 align="center"><strong>Humanoid Soccer and Goalkeeper</strong></h1>
-<p align="center">
-
+<div align="center">
+  
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
+[![YouTube 🎬](https://img.shields.io/badge/Youtube-🎬-red)]()
 
 </div>
+  
 This repository combines the kicker from HumanoidSoccer and the goalkeeper from Humanoid-Goalkeeper into one Isaac Lab scene. It loads both checkpoints and runs a kick-vs-goalkeeper demo
 
 [![teaser](media/teaser.png "teaser")]()
